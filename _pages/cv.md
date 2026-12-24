@@ -16,12 +16,12 @@ Education
 * Bachelor of Economics (S1 Ilmu Ekonomi), Universitas Gadjah Mada
   * Thesis (2020): *The Effect of US Quantitative Easing Policy on Bitcoin and Gold Prices, 2012-2019*. Supervisor: Rimawan Pradiptyo, Ph.D.
 
-<!-- TODO (Richard): add a Work experience section, e.g.
+{% comment %} TODO (Richard): add a Work experience section, e.g.
 Work experience
 ======
 * 20XX - present: Role, Company
   * What you did
--->
+{% endcomment %}
 
 Profile
 ======

@@ -373,6 +373,6 @@ tag_archive:
 # - https://jch.penibelst.de/
 compress_html:
   clippings: all
-  comments: ["<!-- ", " -->"]
+  comments: ["<!--", "-->"] # no spaces: a closing "-->" on its own line would otherwise cut off the rest of the page
   ignore:
     envs: development
