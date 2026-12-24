@@ -66,6 +66,31 @@ jobs:
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5.0.0
 
+  # GitHub turns off scheduled workflows in public repositories after 60 days
+  # without a commit. Once the last commit is 30 days old, save the current
+  # repository list, which also keeps _data/repos.json in the repo fresh.
+  refresh-data:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Commit the repository list if the last commit is over 30 days old
+        run: |
+          age_days=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          echo "Last commit is $age_days days old"
+          if [ "$age_days" -lt 30 ]; then exit 0; fi
+          python3 scripts/fetch_repos.py "${{ github.repository_owner }}" _data/repos.json
+          if git diff --quiet -- _data/repos.json; then echo "No repository changes to save"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh repository list" -- _data/repos.json
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
   # Deployment job
   deploy:
     environment:

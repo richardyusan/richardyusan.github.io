@@ -22,6 +22,7 @@
 - `.github/workflows/jekyll.yml` runs `scripts/fetch_repos.py` before every build. It writes all public repos to `_data/repos.json`.
 - The workflow runs on every push, every 6 hours, and on demand (**Actions → Deploy → Run workflow**).
 - `_includes/repo-cards.html` renders that data. In the browser it also refreshes live from the GitHub API, so a new repo shows up right away.
+- GitHub turns off scheduled workflows after 60 days without a commit. To prevent that, the scheduled run commits the refreshed `_data/repos.json` when the last commit is more than 30 days old.
 - To hide a repo, add its name to `SKIP` in `scripts/fetch_repos.py`.
 
 ## Editing
