@@ -30,4 +30,5 @@
 - Home page: `_pages/about.md`
 - CV: `_pages/cv.md`
 - Menu: `_data/navigation.yml`
-- Publications, talks, teaching, blog: add Markdown files to `_publications/`, `_talks/`, `_teaching/`, `_posts/`. Then add the page back to the menu.
+- Publications, talks, teaching, blog: add Markdown files to `_publications/`, `_talks/`, `_teaching/`, `_posts/`. For talks, teaching and blog, also remove `published: false` from the matching file in `_pages/` (the blog is `year-archive.html`) and add the page back to the menu.
+- Formulas: add `mathjax: true` to a page's front matter to load MathJax on it.

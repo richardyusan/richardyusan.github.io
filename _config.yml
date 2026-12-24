@@ -202,6 +202,10 @@ exclude:
   - markdown_generator
   - talkmap
   - talkmap.py
+  - images/themes          # template demo images, not used on the site
+  - images/wiki
+  - images/editing-talk.png
+  - images/500x300.png
   - "*.ipynb"
   - docker-compose.yaml
   - _config_docker.yml
