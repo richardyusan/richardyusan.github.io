@@ -1,6 +1,21 @@
-# richardyusan.github.io
+<h1 align="center">richardyusan.github.io</h1>
 
-Personal site of Richard Yusan, built on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template.
+<p align="center">
+  Personal site of Richard Yusan, with a project list that updates itself.<br>
+  Built on the <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a> Jekyll template.
+</p>
+
+<p align="center">
+  <a href="https://richardyusan.github.io/"><img alt="Open the site" src="https://img.shields.io/badge/open-richardyusan.github.io-2ea44f"></a>
+  <a href="https://github.com/richardyusan/richardyusan.github.io/actions/workflows/jekyll.yml"><img alt="Deploy" src="https://github.com/richardyusan/richardyusan.github.io/actions/workflows/jekyll.yml/badge.svg"></a>
+  <img alt="built with: Jekyll" src="https://img.shields.io/badge/built%20with-Jekyll-CC0000?logo=jekyll&logoColor=white">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+</p>
+
+<p align="center">
+  <a href="#how-the-project-list-stays-in-sync">Project list</a> ·
+  <a href="#editing">Editing</a>
+</p>
 
 ## How the project list stays in sync
 
