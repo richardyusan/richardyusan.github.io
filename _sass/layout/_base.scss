@@ -16,9 +16,11 @@ body {
 
   margin: 0;
   padding: $masthead-height 0 0;
-  padding-bottom: 9em;
+  box-sizing: border-box;
+  min-height: 100vh; /* lets the footer sit at the bottom of short pages */
   font-family: $global-font-family;
   line-height: 1.5;
+  overflow-wrap: break-word; /* long links and repository names must not widen the page on phones */
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */

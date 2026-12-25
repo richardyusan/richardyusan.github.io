@@ -1,5 +1,6 @@
-# Header links, in order. Talks / Teaching / Blog pages still exist in the
-# template - add them back here once you have content for them.
+# Header links, in order. Talks / Teaching / Blog pages still exist in _pages/
+# but are not published - once you have content for one, remove its
+# "published: false" line and add it back here.
 
 main:
   - title: "Research"

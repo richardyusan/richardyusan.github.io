@@ -5,9 +5,8 @@
 .page__footer {
   @include clearfix;
   background-color: var(--global-footer-bg-color);
-  color: var(--global-text-color-light);
+  color: var(--global-footer-text-color, var(--global-text-color-light));
 
-  float: left;
   margin-left: 0;
   margin-right: 0;
   margin-top: 3em;
@@ -17,9 +16,9 @@
   /* keep footer in normal document flow so custom widgets do not overlap content */
   height: auto;
 
-  /* keep the footer on the bottom of the page */
-  position: fixed;
-  bottom: 0;
+  /* scrolls with the page; on short pages it is pushed to the bottom of the window */
+  position: sticky;
+  top: 100vh;
 
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
@@ -53,15 +52,7 @@
   .fab,
   .far,
   .fal {
-    color: var(--global-text-color-light);
-  }
-}
-
-@media screen and (max-width: 768px) {
-  /* don't pin the footer on mobile devices */
-  .page__footer {
-    position: relative;
-    bottom: auto;
+    color: inherit;
   }
 }
 

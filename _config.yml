@@ -202,6 +202,10 @@ exclude:
   - markdown_generator
   - talkmap
   - talkmap.py
+  - images/themes          # template demo images, not used on the site
+  - images/wiki
+  - images/editing-talk.png
+  - images/500x300.png
   - "*.ipynb"
   - docker-compose.yaml
   - _config_docker.yml
@@ -373,6 +377,6 @@ tag_archive:
 # - https://jch.penibelst.de/
 compress_html:
   clippings: all
-  comments: ["<!-- ", " -->"]
+  comments: ["<!--", "-->"] # no spaces: a closing "-->" on its own line would otherwise cut off the rest of the page
   ignore:
     envs: development
