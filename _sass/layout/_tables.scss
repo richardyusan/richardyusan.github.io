@@ -17,6 +17,7 @@ table {
 
 thead {
   background-color: var(--global-border-color);
+  color: var(--global-thead-text-color, inherit);
   border-bottom: 1px solid var(--global-border-color);
 }
 
